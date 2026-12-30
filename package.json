@@ -1,0 +1,24 @@
+{
+  "name": "cz-receipt",
+  "version": "0.1.0",
+  "description": "Czech receipts for ESC/POS thermal printers, with no dependencies",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "escpos",
+    "receipt",
+    "czech",
+    "cp852",
+    "pos"
+  ],
+  "author": "Jiří Brož",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
